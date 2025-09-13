@@ -42,6 +42,10 @@ pairs_scored.parquet
 # Output files
 TOP_MATCHES.xlsx
 
+# Excel temporary files
+~$*.xlsx
+~$*.xls
+
 # OS
 .DS_Store
 Thumbs.db
